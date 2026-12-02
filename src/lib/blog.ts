@@ -19,10 +19,12 @@ import { gmat735Blog } from "@/data/gmat-735-blog";
 import { gmat440To685Blog } from "@/data/gmat-440-to-685-blog";
 import { bmmAdvertising685Blog } from "@/data/bmm-advertising-685-blog";
 import { whyConsiderMbaHongKongBlog } from "@/data/why-consider-an-mba-in-hong-kong-blog";
+import { cityuhkMbaIntroBlog } from "@/data/cityuhk-mba-introduction-blog";
 import { getSortedWPBlogs, WPBlog } from "./wp-blogs";
 import { sanitizeWpHtml } from "@/lib/sanitize-wp-html";
 
 export const all15MasterBlogs: MasterBlogPost[] = [
+  cityuhkMbaIntroBlog,
   whyConsiderMbaHongKongBlog,
   bmmAdvertising685Blog,
   gmat440To685Blog,
