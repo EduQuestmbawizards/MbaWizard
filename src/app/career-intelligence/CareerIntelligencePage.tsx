@@ -321,7 +321,6 @@ export default function CareerIntelligencePage() {
                       idx === activeStep ? styles.stepTabActive : ""
                     }`}
                   >
-                    <span className={styles.stepTabNum}>{s.step}</span>
                     <span className={styles.stepTabLabel}>{s.tag}</span>
                   </button>
                 ))}

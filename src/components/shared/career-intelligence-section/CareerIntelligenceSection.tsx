@@ -223,7 +223,6 @@ export default function CareerIntelligenceSection() {
                       idx === activeIndex ? styles.tabBtnActive : ""
                     }`}
                   >
-                    <span className={styles.tabNumber}>{idx + 1}</span>
                     <span className={styles.tabName}>{card.tag}</span>
                   </button>
                 ))}
