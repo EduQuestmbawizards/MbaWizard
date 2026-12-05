@@ -11,6 +11,7 @@ interface BlogSearchContainerProps {
 
 const CATEGORIES = [
   "All",
+  "CityUHK MBA",
   "GMAT",
   "GRE",
   "CAT",
@@ -35,6 +36,8 @@ export default function BlogSearchContainer({ initialBlogs }: BlogSearchContaine
         const tags = (b.tags || []).map((t) => t.toLowerCase());
         const selected = selectedCategory.toLowerCase();
 
+        if (selected === "cityuhk mba")
+          return cat.includes("cityuhk") || cat.includes("mba awareness") || cat.includes("mba destination") || tags.some((t) => t.includes("cityuhk") || t.includes("hong kong"));
         if (selected === "gmat") return cat.includes("gmat") || tags.some((t) => t.includes("gmat"));
         if (selected === "gre") return cat.includes("gre") || tags.some((t) => t.includes("gre"));
         if (selected === "cat") return cat.includes("cat") || tags.some((t) => t.includes("cat"));

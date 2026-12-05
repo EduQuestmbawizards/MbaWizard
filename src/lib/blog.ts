@@ -21,10 +21,14 @@ import { bmmAdvertising685Blog } from "@/data/bmm-advertising-685-blog";
 import { whyConsiderMbaHongKongBlog } from "@/data/why-consider-an-mba-in-hong-kong-blog";
 import { cityuhkMbaIntroBlog } from "@/data/cityuhk-mba-introduction-blog";
 import { hkBusinessHubBlog } from "@/data/what-makes-hong-kong-an-international-business-hub-blog";
+import { mbaAwarenessCareerGrowthBlog } from "@/data/mba-awareness-career-growth-blog";
+import { cityuhkProgrammeUnderstandingBlog } from "@/data/cityuhk-mba-programme-understanding-blog";
 import { getSortedWPBlogs, WPBlog } from "./wp-blogs";
 import { sanitizeWpHtml } from "@/lib/sanitize-wp-html";
 
 export const all15MasterBlogs: MasterBlogPost[] = [
+  cityuhkProgrammeUnderstandingBlog,
+  mbaAwarenessCareerGrowthBlog,
   hkBusinessHubBlog,
   cityuhkMbaIntroBlog,
   whyConsiderMbaHongKongBlog,

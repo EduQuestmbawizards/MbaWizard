@@ -110,6 +110,11 @@ export const navigationItems: NavItem[] = [
     subItems: [
       { title: "Global Admissions Consulting", href: "/premium-university-consulting-packages" },
       { title: "CityUHK MBA Hub (Explore)", href: "/cityuhk-mba" },
+      { title: "CityUHK MBA Programme Guide", href: "/blogs/cityuhk-mba-programme-understanding" },
+      { title: "CityUHK MBA Intro (2027)", href: "/blogs/cityuhk-mba-introduction-prospective-applicants" },
+      { title: "Is an MBA Right for You?", href: "/blogs/mba-awareness-career-growth" },
+      { title: "Why MBA in Hong Kong? (2027)", href: "/blogs/why-consider-an-mba-in-hong-kong" },
+      { title: "HK International Business Hub", href: "/blogs/what-makes-hong-kong-an-international-business-hub" },
     ],
   },
   {
