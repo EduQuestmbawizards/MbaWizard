@@ -156,8 +156,7 @@ ul, ol {
 [class*="cardSubtitle"], [class*="CardSubtitle"],
 [class*="cardExcerpt"], [class*="CardExcerpt"],
 [class*="cardItem"], [class*="CardItem"],
-[class*="cardList"], [class*="CardList"],
-[class*="cardLink"], [class*="CardLink"] {
+[class*="cardList"], [class*="CardList"] {
   box-shadow: none !important;
   transform: none !important;
   background: transparent !important;
