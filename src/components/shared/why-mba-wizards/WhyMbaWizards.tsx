@@ -43,12 +43,6 @@ export default function WhyMbaWizards({ exam }: WhyMbaWizardsProps) {
         <div className={styles.statsRow}>
           <div className={styles.statItem}>
             <div className={styles.statNum}>
-              <AnimatedCounter end={98} suffix="%" />
-            </div>
-            <div className={styles.statLabel}>Success Ratio</div>
-          </div>
-          <div className={styles.statItem}>
-            <div className={styles.statNum}>
               <AnimatedCounter end={10} suffix="K+" />
             </div>
             <div className={styles.statLabel}>Happy Students</div>

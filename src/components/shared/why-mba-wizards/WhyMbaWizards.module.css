@@ -12,7 +12,7 @@
 .icon { font-size: 36px; margin-bottom: 16px; }
 .cardTitle { font-size: 20px; font-weight: 800; color: var(--color-primary); margin-bottom: 10px; }
 .cardDesc { font-size: 14px; color: var(--color-text-main); line-height: 1.65; }
-.statsRow { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; background: linear-gradient(135deg, #05164d, #00072d); border-radius: var(--radius-xl); padding: 44px 36px; }
+.statsRow { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; background: linear-gradient(135deg, #05164d, #00072d); border-radius: var(--radius-xl); padding: 44px 36px; }
 .statItem { 
   text-align: center; 
   transition: transform 0.3s ease; 
@@ -33,7 +33,7 @@
 .founderDesc { font-size: 14.5px; color: var(--color-text-main); line-height: 1.7; }
 @media (max-width: 992px) { 
   .grid { grid-template-columns: repeat(2, 1fr); gap: 20px; } 
-  .statsRow { grid-template-columns: repeat(2, 1fr); gap: 18px; padding: 32px 24px; } 
+  .statsRow { grid-template-columns: repeat(3, 1fr); gap: 18px; padding: 32px 24px; } 
   .founderBox { grid-template-columns: 1fr; text-align: center; padding: 30px 20px; } 
   .founderImg { margin: 0 auto; }
 }
@@ -43,7 +43,7 @@
   .header { margin-bottom: 32px; }
   .grid { grid-template-columns: 1fr; gap: 16px; margin-bottom: 36px; } 
   .card { padding: 24px 20px; }
-  .statsRow { grid-template-columns: 1fr 1fr; gap: 14px; padding: 26px 16px; } 
+  .statsRow { grid-template-columns: 1fr; gap: 14px; padding: 26px 16px; } 
   .statNum { font-size: 34px; }
   .statLabel { font-size: 11.5px; }
   .founderBox { padding: 24px 16px; gap: 16px; margin-top: 28px; }
