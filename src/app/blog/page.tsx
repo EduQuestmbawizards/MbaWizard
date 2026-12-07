@@ -1,2 +1,2 @@
 export const revalidate = 3600;
-export { default, metadata } from "../blogs/page";
+export { default, generateMetadata } from "../blogs/page";

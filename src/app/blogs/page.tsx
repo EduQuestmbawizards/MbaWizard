@@ -6,10 +6,37 @@ import styles from "./blogs.module.css";
 
 export const revalidate = 3600; // Revalidate cache every hour
 
-export const metadata: Metadata = blogsMetadata;
+export async function generateMetadata({
+  searchParams,
+}: {
+  searchParams?: Promise<{ page?: string }>;
+}): Promise<Metadata> {
+  const resolved = searchParams ? await searchParams : {};
+  const parsed = Number.parseInt(resolved.page || "1", 10);
+  const page = Number.isFinite(parsed) && parsed > 1 ? parsed : 1;
 
-export default async function BlogsPage() {
+  if (page === 1) {
+    return blogsMetadata;
+  }
+
+  return {
+    ...blogsMetadata,
+    title: `MBA Preparation Blog — Page ${page} | MBA Wizards`,
+    alternates: {
+      canonical: `https://www.mbawizards.co.in/blogs?page=${page}`,
+    },
+  };
+}
+
+export default async function BlogsPage({
+  searchParams,
+}: {
+  searchParams?: Promise<{ page?: string }>;
+}) {
   const blogs = await getAllBlogSummaries();
+  const resolved = searchParams ? await searchParams : {};
+  const parsed = Number.parseInt(resolved.page || "1", 10);
+  const currentPage = Number.isFinite(parsed) && parsed >= 1 ? parsed : 1;
 
   return (
     <>
@@ -36,7 +63,7 @@ export default async function BlogsPage() {
       {/* Interactive Search & Filterable Grid */}
       <section className={styles.contentSection}>
         <div className="container">
-          <BlogSearchContainer initialBlogs={blogs} />
+          <BlogSearchContainer initialBlogs={blogs} currentPage={currentPage} />
         </div>
       </section>
     </main>

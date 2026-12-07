@@ -1,12 +1,16 @@
 "use client";
 
 import { useState, useMemo } from "react";
+import Link from "next/link";
 import { BlogSummary } from "@/lib/blog";
 import BlogCard from "./BlogCard";
 import styles from "./BlogSearchContainer.module.css";
 
+const PAGE_SIZE = 12;
+
 interface BlogSearchContainerProps {
   initialBlogs: BlogSummary[];
+  currentPage?: number;
 }
 
 const CATEGORIES = [
@@ -21,10 +25,13 @@ const CATEGORIES = [
   "Success Stories",
 ];
 
-export default function BlogSearchContainer({ initialBlogs }: BlogSearchContainerProps) {
+export default function BlogSearchContainer({
+  initialBlogs,
+  currentPage = 1,
+}: BlogSearchContainerProps) {
   const [searchQuery, setSearchQuery] = useState("");
   const [selectedCategory, setSelectedCategory] = useState("All");
-  const [visibleCount, setVisibleCount] = useState(12);
+  const [visibleCount, setVisibleCount] = useState(PAGE_SIZE);
 
   const filteredBlogs = useMemo(() => {
     let result = initialBlogs;
@@ -67,7 +74,16 @@ export default function BlogSearchContainer({ initialBlogs }: BlogSearchContaine
     return result;
   }, [initialBlogs, selectedCategory, searchQuery]);
 
-  const displayedBlogs = filteredBlogs.slice(0, visibleCount);
+  const isFiltered = searchQuery.trim().length > 0 || selectedCategory !== "All";
+  const totalPages = Math.max(1, Math.ceil(filteredBlogs.length / PAGE_SIZE));
+  const safePage = Math.min(Math.max(1, currentPage), totalPages);
+  const pageStart = (safePage - 1) * PAGE_SIZE;
+
+  const displayedBlogs = isFiltered
+    ? filteredBlogs.slice(0, visibleCount)
+    : filteredBlogs.slice(pageStart, pageStart + PAGE_SIZE);
+
+  const pageHref = (page: number) => (page <= 1 ? "/blogs" : `/blogs?page=${page}`);
 
   return (
     <div className={styles.container}>
@@ -120,7 +136,13 @@ export default function BlogSearchContainer({ initialBlogs }: BlogSearchContaine
 
       {/* Results Count */}
       <div className={styles.resultsMeta}>
-        Showing <strong>{displayedBlogs.length}</strong> of <strong>{filteredBlogs.length}</strong> articles
+        Showing{" "}
+        <strong>
+          {isFiltered
+            ? displayedBlogs.length
+            : `${filteredBlogs.length === 0 ? 0 : pageStart + 1}–${pageStart + displayedBlogs.length}`}
+        </strong>{" "}
+        of <strong>{filteredBlogs.length}</strong> articles
         {searchQuery && <span> for &ldquo;{searchQuery}&rdquo;</span>}
       </div>
 
@@ -151,17 +173,46 @@ export default function BlogSearchContainer({ initialBlogs }: BlogSearchContaine
         </div>
       )}
 
-      {/* Load More Button */}
-      {visibleCount < filteredBlogs.length && (
-        <div className={styles.loadMoreWrapper}>
-          <button
-            type="button"
-            className={styles.loadMoreBtn}
-            onClick={() => setVisibleCount((prev) => prev + 12)}
-          >
-            Load More Articles ({filteredBlogs.length - visibleCount} remaining)
-          </button>
-        </div>
+      {/* Crawlable Pagination (Archive Mode) or Load More (Filtered Mode) */}
+      {!isFiltered && totalPages > 1 ? (
+        <nav aria-label="Blog pagination" className={styles.paginationNav}>
+          {safePage > 1 && (
+            <Link href={pageHref(safePage - 1)} className={styles.pageLink}>
+              ← Previous
+            </Link>
+          )}
+          <div className={styles.pageNumbers}>
+            {Array.from({ length: totalPages }, (_, i) => i + 1).map((page) =>
+              page === safePage ? (
+                <span key={page} aria-current="page" className={`${styles.pageNum} ${styles.activePage}`}>
+                  {page}
+                </span>
+              ) : (
+                <Link key={page} href={pageHref(page)} className={styles.pageNum}>
+                  {page}
+                </Link>
+              )
+            )}
+          </div>
+          {safePage < totalPages && (
+            <Link href={pageHref(safePage + 1)} className={styles.pageLink}>
+              Next →
+            </Link>
+          )}
+        </nav>
+      ) : (
+        isFiltered &&
+        visibleCount < filteredBlogs.length && (
+          <div className={styles.loadMoreWrapper}>
+            <button
+              type="button"
+              className={styles.loadMoreBtn}
+              onClick={() => setVisibleCount((prev) => prev + PAGE_SIZE)}
+            >
+              Load More Articles ({filteredBlogs.length - visibleCount} remaining)
+            </button>
+          </div>
+        )
       )}
     </div>
   );
