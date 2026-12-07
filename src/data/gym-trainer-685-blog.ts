@@ -352,7 +352,7 @@ export const gymTrainer685Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "Whether you live in [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon), [Noida](/gmat-coaching-in-noida), Faridabad or anywhere else in India, the online format means you can access the same quality of coaching from home. If you are looking for [GMAT coaching in Delhi NCR](/gmat-coaching) or the best [online GMAT coaching in India](/gmat-coaching), MbaWizards offers the resources, personal support and commitment that can help you move from where you are to where you want to be. Also read our alumni success story on [conquering verbal phobia to score V47](/blog/gmat-verbal-47-success-story-mbawizards).",
+      text: "Whether you live in [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon), [Noida](/gmat-coaching-in-noida), Faridabad or anywhere else in India, the online format means you can access the same quality of coaching from home. If you are looking for [GMAT coaching in Delhi NCR](/gmat-coaching) or the best [online GMAT coaching in India](/gmat-coaching), MbaWizards offers the resources, personal support and commitment that can help you move from where you are to where you want to be. Also read our alumni success story on [conquering verbal phobia to score V47](/blogs/gmat-verbal-47-success-story-mbawizards).",
     },
     {
       type: "heading",

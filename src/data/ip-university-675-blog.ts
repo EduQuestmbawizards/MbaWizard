@@ -203,7 +203,7 @@ export const ipUniversity675Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "The result was a toolkit that allowed me to approach even the toughest Verbal questions with ease and precision. That toolkit is what gave me confidence on test day. (You can also read our alumni story on [scoring V47 on GMAT Verbal](/blog/gmat-verbal-47-success-story-mbawizards)).",
+      text: "The result was a toolkit that allowed me to approach even the toughest Verbal questions with ease and precision. That toolkit is what gave me confidence on test day. (You can also read our alumni story on [scoring V47 on GMAT Verbal](/blogs/gmat-verbal-47-success-story-mbawizards)).",
     },
     {
       type: "heading",
@@ -343,7 +343,7 @@ export const ipUniversity675Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "If you are searching for [GMAT coaching in Delhi NCR](/gmat-coaching), whether you live near [Dwarka](/gmat-coaching-in-delhi), in [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon) or [Noida](/gmat-coaching-in-noida), or you prefer to study online from anywhere in India, MbaWizards is a trusted partner that can help you move closer to your MBA goals. You can also explore our [fitness coach to GMAT 685 success story](/blog/gym-trainer-to-gmat-685-focus-success-story).",
+      text: "If you are searching for [GMAT coaching in Delhi NCR](/gmat-coaching), whether you live near [Dwarka](/gmat-coaching-in-delhi), in [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon) or [Noida](/gmat-coaching-in-noida), or you prefer to study online from anywhere in India, MbaWizards is a trusted partner that can help you move closer to your MBA goals. You can also explore our [fitness coach to GMAT 685 success story](/blogs/gym-trainer-to-gmat-685-focus-success-story).",
     },
     {
       type: "heading",

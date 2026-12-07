@@ -231,7 +231,7 @@ export const gmat735Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "For someone with a demanding job, accessibility is not a luxury. It is a necessity. (See also our [fitness coach to 685 Focus story](/blog/gym-trainer-to-gmat-685-focus-success-story) and our [IP University to 675 story](/blog/ip-university-ylp-gmat-675-focus-success-story)).",
+      text: "For someone with a demanding job, accessibility is not a luxury. It is a necessity. (See also our [fitness coach to 685 Focus story](/blogs/gym-trainer-to-gmat-685-focus-success-story) and our [IP University to 675 story](/blogs/ip-university-ylp-gmat-675-focus-success-story)).",
     },
     {
       type: "heading",

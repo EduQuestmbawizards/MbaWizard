@@ -40,7 +40,7 @@ export const mbaAwarenessCareerGrowthBlog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "Whether you are evaluating programmes in India, Hong Kong, Europe, or the US, reflecting honestly on your goals comes first. At the end of this guide, you can download our free **MBA Career Reflection Workbook (8-page PDF)**. *(Part of our [CityUHK MBA & Hong Kong Series](/cityuhk-mba) — also see [Why Consider an MBA in Hong Kong?](/blog/why-consider-an-mba-in-hong-kong) and [CityUHK MBA Programme Understanding](/blog/cityuhk-mba-programme-understanding)).*",
+      text: "Whether you are evaluating programmes in India, Hong Kong, Europe, or the US, reflecting honestly on your goals comes first. At the end of this guide, you can download our free **MBA Career Reflection Workbook (8-page PDF)**. *(Part of our [CityUHK MBA & Hong Kong Series](/cityuhk-mba) — also see [Why Consider an MBA in Hong Kong?](/blogs/why-consider-an-mba-in-hong-kong) and [CityUHK MBA Programme Understanding](/blogs/cityuhk-mba-programme-understanding)).*",
     },
     {
       type: "heading",
@@ -126,7 +126,7 @@ export const mbaAwarenessCareerGrowthBlog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "Format matters as much as brand. Ask whether you can keep working — for instance, CityUHK's MBA offers three study schedules: Full-time (Weekday Mode), Full-time (Weekend Mode) and Part-time. Check normal study periods, experiential components (projects, residential trips, workshops), class profile, and total cost (tuition, living costs, scholarships, opportunity cost). For CityUHK-specific details, see our companion guide: [CityUHK MBA Programme Understanding](/blog/cityuhk-mba-programme-understanding).",
+      text: "Format matters as much as brand. Ask whether you can keep working — for instance, CityUHK's MBA offers three study schedules: Full-time (Weekday Mode), Full-time (Weekend Mode) and Part-time. Check normal study periods, experiential components (projects, residential trips, workshops), class profile, and total cost (tuition, living costs, scholarships, opportunity cost). For CityUHK-specific details, see our companion guide: [CityUHK MBA Programme Understanding](/blogs/cityuhk-mba-programme-understanding).",
     },
     {
       type: "paragraph",
@@ -193,10 +193,10 @@ export const mbaAwarenessCareerGrowthBlog: MasterBlogPost = {
       type: "list",
       ordered: false,
       items: [
-        "[Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blog/why-consider-an-mba-in-hong-kong)",
-        "[CityUHK MBA: An Introduction for Prospective Applicants](/blog/cityuhk-mba-introduction-prospective-applicants)",
-        "[What Makes Hong Kong an International Business Hub?](/blog/what-makes-hong-kong-an-international-business-hub)",
-        "[CityUHK MBA Programme Understanding: Structure, Format & Curriculum](/blog/cityuhk-mba-programme-understanding)",
+        "[Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blogs/why-consider-an-mba-in-hong-kong)",
+        "[CityUHK MBA: An Introduction for Prospective Applicants](/blogs/cityuhk-mba-introduction-prospective-applicants)",
+        "[What Makes Hong Kong an International Business Hub?](/blogs/what-makes-hong-kong-an-international-business-hub)",
+        "[CityUHK MBA Programme Understanding: Structure, Format & Curriculum](/blogs/cityuhk-mba-programme-understanding)",
         "[CityUHK MBA Hub Page](/cityuhk-mba)",
       ],
     },

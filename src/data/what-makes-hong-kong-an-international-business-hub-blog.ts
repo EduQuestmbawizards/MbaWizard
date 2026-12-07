@@ -155,7 +155,7 @@ export const hkBusinessHubBlog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "Rankings change every year and methodologies differ, so use them as one input alongside curriculum fit, cost, location and career outcomes. Also read Day 1 ([Why Consider an MBA in Hong Kong?](/blog/why-consider-an-mba-in-hong-kong)) and Day 2 ([CityUHK MBA: An Introduction for Prospective Applicants](/blog/cityuhk-mba-introduction-prospective-applicants)).",
+      text: "Rankings change every year and methodologies differ, so use them as one input alongside curriculum fit, cost, location and career outcomes. Also read Day 1 ([Why Consider an MBA in Hong Kong?](/blogs/why-consider-an-mba-in-hong-kong)) and Day 2 ([CityUHK MBA: An Introduction for Prospective Applicants](/blogs/cityuhk-mba-introduction-prospective-applicants)).",
     },
     {
       type: "heading",

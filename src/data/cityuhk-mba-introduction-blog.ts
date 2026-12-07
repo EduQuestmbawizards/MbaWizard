@@ -40,7 +40,7 @@ export const cityuhkMbaIntroBlog: MasterBlogPost = {
     },
     {
       type: "highlight",
-      text: "**Disclosure:** MBA Wizard partners with CityUHK to support prospective MBA applicants. Programme details can change, so always confirm on the official CityUHK website before applying. *New to Hong Kong as a study destination? Read Day 1 of this series first: [Why Consider an MBA in Hong Kong?](/blog/why-consider-an-mba-in-hong-kong)*",
+      text: "**Disclosure:** MBA Wizard partners with CityUHK to support prospective MBA applicants. Programme details can change, so always confirm on the official CityUHK website before applying. *New to Hong Kong as a study destination? Read Day 1 of this series first: [Why Consider an MBA in Hong Kong?](/blogs/why-consider-an-mba-in-hong-kong)*",
     },
     {
       type: "heading",
@@ -81,7 +81,7 @@ export const cityuhkMbaIntroBlog: MasterBlogPost = {
       items: [
         "**Full-time (Weekday Mode):** Suits applicants who can step away from work for an intensive one-year experience. Classes run on weekdays (daytime and evenings), with some electives on Sundays.",
         "**Full-time (Weekend Mode) and Part-time:** Designed for professionals who want to keep working. Per the university, these options are aimed at Greater Bay Area and Hong Kong professionals, with classes concentrated on Fridays (evening electives) and weekends.",
-        "**Important note for international applicants:** Non-local students are admitted to either full-time or part-time study and must keep the required credit load. Any change needs university approval. (If you plan to rely on Hong Kong's 24-month IANG post-study stay, verify full-time locally accredited alignment as detailed in our [Hong Kong MBA Destination Guide](/blog/why-consider-an-mba-in-hong-kong)).",
+        "**Important note for international applicants:** Non-local students are admitted to either full-time or part-time study and must keep the required credit load. Any change needs university approval. (If you plan to rely on Hong Kong's 24-month IANG post-study stay, verify full-time locally accredited alignment as detailed in our [Hong Kong MBA Destination Guide](/blogs/why-consider-an-mba-in-hong-kong)).",
       ],
     },
     {
@@ -221,7 +221,7 @@ export const cityuhkMbaIntroBlog: MasterBlogPost = {
         "CityUHK Postgraduate Admissions, P11 Master of Business Administration (2027 entry): [cityu.edu.hk/pg/programme/program-list/2027/college-of-business/college-of-business/p11](https://www.cityu.edu.hk/pg/programme/program-list/2027/college-of-business/college-of-business/p11)",
         "CityUHK MBA programme website: [mba.cb.cityu.edu.hk](https://mba.cb.cityu.edu.hk/)",
         "2026-intake fee statement: [cb.cityu.edu.hk/programmes/programme-finder/details?code=P11](https://www.cb.cityu.edu.hk/programmes/programme-finder/details?code=P11)",
-        "Series Day 1: [Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blog/why-consider-an-mba-in-hong-kong)",
+        "Series Day 1: [Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blogs/why-consider-an-mba-in-hong-kong)",
       ],
     },
   ],

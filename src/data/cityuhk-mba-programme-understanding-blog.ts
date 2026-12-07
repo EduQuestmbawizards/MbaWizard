@@ -157,7 +157,7 @@ export const cityuhkProgrammeUnderstandingBlog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "The CityUHK MBA may suit candidates seeking a general management MBA with an international business outlook, flexible weekend or part-time options while working, analytics/technology/FinTech exposure, and strong links with Hong Kong and the Greater Bay Area. It may be less suitable if you require a concentration-based curriculum for 2026+ intakes. Not sure if an MBA fits your goals yet? Read our companion reflection guide: [Is an MBA Right for You?](/blog/mba-awareness-career-growth).",
+      text: "The CityUHK MBA may suit candidates seeking a general management MBA with an international business outlook, flexible weekend or part-time options while working, analytics/technology/FinTech exposure, and strong links with Hong Kong and the Greater Bay Area. It may be less suitable if you require a concentration-based curriculum for 2026+ intakes. Not sure if an MBA fits your goals yet? Read our companion reflection guide: [Is an MBA Right for You?](/blogs/mba-awareness-career-growth).",
     },
     {
       type: "list",
@@ -220,10 +220,10 @@ export const cityuhkProgrammeUnderstandingBlog: MasterBlogPost = {
       type: "list",
       ordered: false,
       items: [
-        "[Is an MBA Right for You? Value, Leadership, Skills and Career Reflection](/blog/mba-awareness-career-growth)",
-        "[Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blog/why-consider-an-mba-in-hong-kong)",
-        "[CityUHK MBA: An Introduction for Prospective Applicants](/blog/cityuhk-mba-introduction-prospective-applicants)",
-        "[What Makes Hong Kong an International Business Hub?](/blog/what-makes-hong-kong-an-international-business-hub)",
+        "[Is an MBA Right for You? Value, Leadership, Skills and Career Reflection](/blogs/mba-awareness-career-growth)",
+        "[Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blogs/why-consider-an-mba-in-hong-kong)",
+        "[CityUHK MBA: An Introduction for Prospective Applicants](/blogs/cityuhk-mba-introduction-prospective-applicants)",
+        "[What Makes Hong Kong an International Business Hub?](/blogs/what-makes-hong-kong-an-international-business-hub)",
         "[CityUHK MBA Hub Page](/cityuhk-mba)",
       ],
     },

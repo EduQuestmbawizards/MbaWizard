@@ -167,7 +167,7 @@ export const gmat440To685Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "The Verbal section of the MbaWizards curriculum was outstanding. It was systematic, clear, and eliminated all guesswork. In Critical Reasoning, I learned how to identify conclusions, premises, and hidden assumptions using Reema Ma'am's pre-thinking framework. In Reading Comprehension, I stopped memorising details and learned to map passage structures and author tone. (See also our [V47 verbal transformation story](/blog/gmat-verbal-47-success-story-mbawizards)).",
+      text: "The Verbal section of the MbaWizards curriculum was outstanding. It was systematic, clear, and eliminated all guesswork. In Critical Reasoning, I learned how to identify conclusions, premises, and hidden assumptions using Reema Ma'am's pre-thinking framework. In Reading Comprehension, I stopped memorising details and learned to map passage structures and author tone. (See also our [V47 verbal transformation story](/blogs/gmat-verbal-47-success-story-mbawizards)).",
     },
     {
       type: "heading",
@@ -269,7 +269,7 @@ export const gmat440To685Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "If you are preparing for the GMAT in [Gurgaon](/gmat-coaching-in-gurgaon), [Delhi](/gmat-coaching-in-delhi), [Noida](/gmat-coaching-in-noida) or anywhere in Delhi NCR, or learning online across India, MbaWizards offers the structure and personal support to turn your lowest point into your biggest win. You can also explore our [working professional GMAT 735 success story](/blog/gmat-735-success-story-working-professional-mbawizards) and our [gym trainer to 685 transformation](/blog/gym-trainer-to-gmat-685-focus-success-story).",
+      text: "If you are preparing for the GMAT in [Gurgaon](/gmat-coaching-in-gurgaon), [Delhi](/gmat-coaching-in-delhi), [Noida](/gmat-coaching-in-noida) or anywhere in Delhi NCR, or learning online across India, MbaWizards offers the structure and personal support to turn your lowest point into your biggest win. You can also explore our [working professional GMAT 735 success story](/blogs/gmat-735-success-story-working-professional-mbawizards) and our [gym trainer to 685 transformation](/blogs/gym-trainer-to-gmat-685-focus-success-story).",
     },
     {
       type: "heading",

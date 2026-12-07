@@ -204,7 +204,7 @@ export const bmmAdvertising685Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "While Quant was my challenge, Verbal was where my background became an asset. Years of reading briefs and analysing messaging gave me natural intuition in Critical Reasoning and Reading Comprehension. With Reema Ma'am's structural guidance, I turned intuition into rule-based accuracy. (Read our [V47 verbal mastery debrief](/blog/gmat-verbal-47-success-story-mbawizards)).",
+      text: "While Quant was my challenge, Verbal was where my background became an asset. Years of reading briefs and analysing messaging gave me natural intuition in Critical Reasoning and Reading Comprehension. With Reema Ma'am's structural guidance, I turned intuition into rule-based accuracy. (Read our [V47 verbal mastery debrief](/blogs/gmat-verbal-47-success-story-mbawizards)).",
     },
     {
       type: "paragraph",
@@ -277,7 +277,7 @@ export const bmmAdvertising685Blog: MasterBlogPost = {
     },
     {
       type: "paragraph",
-      text: "Whether you are in Mumbai, [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon), [Noida](/gmat-coaching-in-noida) or learning [online across India](/gmat-coaching), MbaWizards offers the structure, empathy, and expertise to help non-traditional candidates achieve 97th percentile results. Also check our [underdog 440 to 685 consultant debrief](/blog/gmat-440-to-685-focus-underdog-debrief-mbawizards) and our [gym trainer to 685 story](/blog/gym-trainer-to-gmat-685-focus-success-story).",
+      text: "Whether you are in Mumbai, [Delhi](/gmat-coaching-in-delhi), [Gurgaon](/gmat-coaching-in-gurgaon), [Noida](/gmat-coaching-in-noida) or learning [online across India](/gmat-coaching), MbaWizards offers the structure, empathy, and expertise to help non-traditional candidates achieve 97th percentile results. Also check our [underdog 440 to 685 consultant debrief](/blogs/gmat-440-to-685-focus-underdog-debrief-mbawizards) and our [gym trainer to 685 story](/blogs/gym-trainer-to-gmat-685-focus-success-story).",
     },
     {
       type: "heading",
