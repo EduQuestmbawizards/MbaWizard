@@ -39,7 +39,7 @@ export default function GreBangaloreContent() {
       <MythVsFact exam="GRE" items={greMyths} />
       <GreCityFeatures city={data.city} features={data.features} />
       <GreCityBatches city={data.city} />
-      <TestimonialsCarousel testimonials={greTestimonials} title="From ${data.city} to World-Class Universities" titleHighlight="GRE Success Stories" />
+      <TestimonialsCarousel testimonials={greTestimonials} title={`From ${data.city} to World-Class Universities`} titleHighlight="GRE Success Stories" />
       <ExamUpdates defaultExam="GRE" />
       <ExamTimetable defaultExam="GRE" />
       <RelatedArticles articles={articles} title="GRE Tips, Guides" titleHighlight="& Resources" />
