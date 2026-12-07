@@ -8,6 +8,9 @@ const data = catCitiesData.chandigarh;
 export const metadata: Metadata = {
   title: data.metaTitle,
   description: data.metaDescription,
+  alternates: {
+    canonical: `https://www.mbawizards.co.in/${data.slug}`,
+  },
 };
 
 export default function CatChandigarhPage() {
