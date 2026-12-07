@@ -44,7 +44,7 @@ export const aboutJsonLd = {
         description:
           "Personalized GMAT, GRE, and CAT Coaching and Global MBA Admissions Consulting with Ability-Based Modeling.",
         url: "https://www.mbawizards.co.in",
-        logo: "https://www.mbawizards.co.in/wp-content/uploads/2025/08/cropped-cropped-Logo.jpg",
+        logo: "https://www.mbawizards.co.in/images/common/mbawizards-logo.png",
       },
     },
     {

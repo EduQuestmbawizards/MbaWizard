@@ -8,18 +8,23 @@ export const organizationSchema = {
       "@id": `${siteConfig.url}/#organization`,
       name: siteConfig.name,
       url: siteConfig.url,
-      logo: "https://www.mbawizards.co.in/wp-content/uploads/2025/08/cropped-cropped-Logo.jpg",
+      logo: `${siteConfig.url}/images/common/mbawizards-logo.png`,
       description:
         "Achieve your dream MBA with MBA Wizards. Expert coaching for GMAT, GRE, CAT, and admissions counseling. Personalized study plans, AI-based analytics, and proven success for Indian aspirants.",
       telephone: siteConfig.phone,
       email: siteConfig.email,
-      address: siteConfig.addresses.map((addr) => ({
-        "@type": "PostalAddress",
-        streetAddress: addr.address,
-        addressLocality: "Gurgaon",
-        addressRegion: "Haryana",
-        addressCountry: "IN",
-      })),
+      address: siteConfig.addresses.map((addr) => {
+        const postalMatch = addr.address.match(/\b(\d{6})\b/);
+        const locality = addr.address.includes("Gurugram") ? "Gurugram" : "Gurgaon";
+        return {
+          "@type": "PostalAddress",
+          streetAddress: addr.address,
+          addressLocality: locality,
+          addressRegion: "Haryana",
+          ...(postalMatch ? { postalCode: postalMatch[1] } : {}),
+          addressCountry: "IN",
+        };
+      }),
       sameAs: siteConfig.socialLinks.map((link) => link.url),
     },
     {

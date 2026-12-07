@@ -43,6 +43,17 @@ export const cityJsonLd = {
       },
     },
     {
+      "@type": "Course",
+      name: `GMAT Coaching in ${data.city} — GMAT Focus Edition`,
+      description: data.metaDescription,
+      url: `https://www.mbawizards.co.in/${data.slug}`,
+      provider: {
+        "@type": "Organization",
+        name: "MBA Wizards",
+        sameAs: "https://www.mbawizards.co.in",
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.mbawizards.co.in" },

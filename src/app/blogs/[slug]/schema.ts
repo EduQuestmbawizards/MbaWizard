@@ -13,7 +13,7 @@ export function generateBlogPostSchema(post: BlogPost | Blog) {
   const coverImage =
     "coverImage" in post && post.coverImage
       ? post.coverImage
-      : "https://www.mbawizards.co.in/wp-content/uploads/2025/08/cropped-cropped-Logo.jpg";
+      : "https://www.mbawizards.co.in/images/common/mbawizards-logo.png";
 
   const graph: Record<string, unknown>[] = [
     {
@@ -39,7 +39,7 @@ export function generateBlogPostSchema(post: BlogPost | Blog) {
         url: "https://www.mbawizards.co.in",
         logo: {
           "@type": "ImageObject",
-          url: "https://www.mbawizards.co.in/wp-content/uploads/2025/08/cropped-cropped-Logo.jpg",
+          url: "https://www.mbawizards.co.in/images/common/mbawizards-logo.png",
         },
       },
       mainEntityOfPage: {

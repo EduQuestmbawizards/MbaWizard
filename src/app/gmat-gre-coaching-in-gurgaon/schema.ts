@@ -47,6 +47,18 @@ export const cityJsonLd = {
       },
     },
     {
+      "@type": "Course",
+      name: `GMAT & GRE Dual Coaching in ${data.city}`,
+      description:
+        "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty and personalized coaching for top MBA admissions.",
+      url: `https://www.mbawizards.co.in/${data.slug}`,
+      provider: {
+        "@type": "Organization",
+        name: "MBA Wizards",
+        sameAs: "https://www.mbawizards.co.in",
+      },
+    },
+    {
       "@type": "BreadcrumbList",
       itemListElement: [
         { "@type": "ListItem", position: 1, name: "Home", item: "https://www.mbawizards.co.in" },

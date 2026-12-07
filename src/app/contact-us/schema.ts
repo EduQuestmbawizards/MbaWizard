@@ -37,7 +37,7 @@ export const contactJsonLd = {
         "@type": "EducationalOrganization",
         name: "MBA Wizards",
         url: "https://www.mbawizards.co.in",
-        logo: "https://www.mbawizards.co.in/wp-content/uploads/2025/08/cropped-cropped-Logo.jpg",
+        logo: "https://www.mbawizards.co.in/images/common/mbawizards-logo.png",
         telephone: "+91-9958041888",
         email: "info@mbawizards.co.in",
         openingHoursSpecification: [
