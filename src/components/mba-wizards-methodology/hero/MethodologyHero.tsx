@@ -1,5 +1,3 @@
-"use client";
-
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import { siteConfig } from "@/data/site-config";

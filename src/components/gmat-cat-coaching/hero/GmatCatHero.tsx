@@ -1,13 +1,9 @@
-"use client";
-
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
+import OpenDemoButton from "@/components/shared/open-demo-button/OpenDemoButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./GmatCatHero.module.css";
 
 export default function GmatCatHero() {
-  const handleOpenDemo = () => {
-    window.dispatchEvent(new CustomEvent("open-book-demo"));
-  };
 
   return (
     <section className={styles.hero}>
@@ -22,9 +18,7 @@ export default function GmatCatHero() {
         </p>
 
         <div className={styles.actions}>
-          <button type="button" onClick={handleOpenDemo} className={styles.primaryBtn}>
-            Book a Free Demo
-          </button>
+          <OpenDemoButton label="Book a Free Demo" className={styles.primaryBtn} />
           <a
             href={`${siteConfig.whatsappUrl}%2C%20i%27m%20looking%20for%20GMAT%26CAT%20Coaching.`}
             target="_blank"

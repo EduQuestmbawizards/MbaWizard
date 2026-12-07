@@ -1,7 +1,6 @@
-"use client";
-
 import Link from "next/link";
 import Image from "next/image";
+import OpenDemoButton from "@/components/shared/open-demo-button/OpenDemoButton";
 import type { BlogPost } from "@/data/blogs-data";
 import styles from "./blog-post.module.css";
 
@@ -10,9 +9,6 @@ interface BlogPostContentProps {
 }
 
 export default function BlogPostContent({ post }: BlogPostContentProps) {
-  const handleOpenDemo = () => {
-    window.dispatchEvent(new CustomEvent("open-book-demo"));
-  };
 
   return (
     <article className={styles.articleSection}>
@@ -61,9 +57,7 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
             Join MBA Wizards for personalized, ability-based coaching led by IIT Roorkee alumni.
             Book a 1-on-1 diagnostic assessment session today.
           </p>
-          <button type="button" onClick={handleOpenDemo} className={styles.ctaBtn}>
-            Book Free Demo
-          </button>
+          <OpenDemoButton label="Book Free Demo" className={styles.ctaBtn} />
         </div>
       </div>
     </article>
