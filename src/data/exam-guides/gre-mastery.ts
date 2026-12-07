@@ -60,7 +60,7 @@ export const greMasteryData: ExamMasteryData = {
       duration: "Weeks 10–12",
       title: "Full-Length Mocks & AWA Writing Clinics",
       description: "Complete 8 full-length simulated GRE tests with human-graded AWA essays and section adaptation analysis.",
-      wizardsSupport: "Detailed AWA template feedback, score guarantee clinics for retakers, and university shortlisting advisory."
+      wizardsSupport: "Detailed AWA template feedback, dedicated retaker clinics, and university shortlisting advisory."
     }
   ],
   scoringBenchmarks: [

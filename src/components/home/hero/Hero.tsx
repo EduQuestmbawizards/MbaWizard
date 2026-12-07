@@ -34,8 +34,9 @@ export const heroItems: HeroFeatureItem[] = [
     description:
       "End-to-end mentorship with IIT Roorkee & elite B-School alumni. Comprehensive profile evaluation, narrative crafting, CV overhaul, recommendation strategy, essay review, and blind mock interviews for Ivy League, M7, Europe & top Indian MBA programs.",
     highlights: [
-      "98% M7 & Top Global MBA Conversion Rate",
-      "$4.2M+ In Merit Scholarships Secured (2024–26)",
+      // TODO: Exact figures can be restored with a footnote once substantiated.
+      "Students admitted to M7 and top global MBA programs",
+      "Merit scholarships secured by our students",
       "Direct 1-on-1 Mentorship With Surinder Gupta",
       "Wharton, INSEAD, Columbia & IIM Alumni Panel",
     ],

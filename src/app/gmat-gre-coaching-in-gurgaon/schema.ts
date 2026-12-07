@@ -6,14 +6,14 @@ const data = gmatGreCitiesData.gurgaon;
 export const cityMetadata: Metadata = {
   title: "GMAT GRE Coaching in Gurgaon | Best Test Prep — MBA Wizards",
   description:
-    "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty, personalized training, and guaranteed results for top admissions.",
+    "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty and personalized coaching for top MBA admissions.",
   alternates: {
     canonical: `https://www.mbawizards.co.in/${data.slug}`,
   },
   openGraph: {
     title: "GMAT GRE Coaching in Gurgaon | Best Test Prep — MBA Wizards",
     description:
-      "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty, personalized training, and guaranteed results for top admissions.",
+      "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty and personalized coaching for top MBA admissions.",
     url: `https://www.mbawizards.co.in/${data.slug}`,
     siteName: "MBA Wizards",
     locale: "en_IN",
@@ -23,7 +23,7 @@ export const cityMetadata: Metadata = {
     card: "summary_large_image",
     title: "GMAT GRE Coaching in Gurgaon | Best Test Prep — MBA Wizards",
     description:
-      "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty, personalized training, and guaranteed results for top admissions.",
+      "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty and personalized coaching for top MBA admissions.",
   },
 };
 
@@ -34,7 +34,7 @@ export const cityJsonLd = {
       "@type": "EducationalOrganization",
       name: `MBA Wizards - GMAT+GRE Coaching in ${data.city}`,
       description:
-        "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty, personalized training, and guaranteed results for top admissions.",
+        "Master both GMAT and GRE with MBA Wizards' comprehensive coaching in Gurgaon. Expert faculty and personalized coaching for top MBA admissions.",
       url: `https://www.mbawizards.co.in/${data.slug}`,
       telephone: data.phone,
       address: {

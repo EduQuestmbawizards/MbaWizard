@@ -28,8 +28,8 @@ const pillars = [
   },
   {
     icon: "🏆",
-    title: "Guaranteed Score Growth",
-    text: "Our structured pedagogy consistently delivers 70–100+ point improvements for re-takers and 700+ baseline scores for first-time aspirants.",
+    title: "Structured Score Improvement",
+    text: "Personalized plans built around your baseline score.",
   },
 ];
 
