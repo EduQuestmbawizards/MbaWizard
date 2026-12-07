@@ -3,14 +3,14 @@ import type { Metadata } from "next";
 export const gmatMetadata: Metadata = {
   title: "Best GMAT Coaching | Expert Preparation Classes | MBA Wizards",
   description:
-    "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and guaranteed results for top MBA admissions.",
+    "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and personalized coaching for top MBA admissions.",
   alternates: {
     canonical: "https://www.mbawizards.co.in/gmat-coaching",
   },
   openGraph: {
     title: "Best GMAT Coaching | Expert Preparation Classes | MBA Wizards",
     description:
-      "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and guaranteed results for top MBA admissions.",
+      "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and personalized coaching for top MBA admissions.",
     url: "https://www.mbawizards.co.in/gmat-coaching",
     siteName: "MBA Wizards",
     locale: "en_IN",
@@ -20,7 +20,7 @@ export const gmatMetadata: Metadata = {
     card: "summary_large_image",
     title: "Best GMAT Coaching | Expert Preparation Classes | MBA Wizards",
     description:
-      "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and guaranteed results for top MBA admissions.",
+      "Transform your GMAT scores with MBA Wizards' proven coaching methodology. Expert faculty, personalized training, and personalized coaching for top MBA admissions.",
   },
 };
 

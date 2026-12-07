@@ -27,7 +27,7 @@ export default function GmatHero() {
           Top <span className={styles.titleHighlight}>GMAT Prep Coaching</span>
         </h1>
         <p className={styles.description}>
-          Expert IIT/IIM faculty, personalized ability-based training, and guaranteed results for top global and Indian MBA admissions.
+          Expert IIT/IIM faculty, personalized ability-based training, and personalized coaching for top global and Indian MBA admissions.
         </p>
 
         <div className={styles.actions}>
