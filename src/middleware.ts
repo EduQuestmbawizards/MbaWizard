@@ -5,9 +5,12 @@ import blogSlugs from "@/data/all-blog-slugs.json";
 const knownAppRoutes = new Set([
   "",
   "about-us",
+  "ai-study-planner",
   "blog",
   "blogs",
+  "career-intelligence",
   "cat",
+  "cityuhk-mba",
   "contact-us",
   "corporate-training",
   "education-loan",
