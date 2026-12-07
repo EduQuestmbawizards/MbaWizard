@@ -24,8 +24,7 @@ const data = greCitiesData.noida;
 
 const articles = [
   { tag: "GRE Tips", emoji: "📖", title: "GRE Verbal 160+: The Complete Text Completion and RC Strategy Guide", excerpt: "Systematic approach to GRE Text Completion, Sentence Equivalence, and Reading Comprehension — with practice sets and time-management heuristics.", href: "/blogs/gre-verbal-160-strategy" },
-  { tag: "Quant Guide", emoji: "🔢", title: "GRE Quant 166+: Quantitative Comparison Mastery and Mental Math Tricks", excerpt: "Advanced strategies for Quantitative Comparison questions that account for the most difficult problems at the 90th+ percentile GRE level.", href: "/blogs/gre-quant-166-strategy" },
-  { tag: "Universities", emoji: "🌍", title: "Top MS Programs in the USA That Accept GRE Scores in 2025–26", excerpt: "A curated list of 50+ top MS programs at MIT, Stanford, Carnegie Mellon, and other elite universities with GRE cutoffs and application timelines.", href: "/blogs/top-ms-programs-gre-2025" }
+  { tag: "Universities", emoji: "🌍", title: "Top MS Programs in the USA That Accept GRE Scores in 2025–26", excerpt: "A curated list of 50+ top MS programs at MIT, Stanford, Carnegie Mellon, and other elite universities with GRE cutoffs and application timelines.", href: "/blogs/engineers-guide-to-gre-success" }
 ];
 
 export default function GreNoidaContent() {

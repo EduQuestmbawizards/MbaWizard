@@ -26,8 +26,8 @@ const data = gmatCatCitiesData.chennai;
 
 const articles = [
   { tag: "Dual Prep", emoji: "🎯", title: "GMAT vs CAT: Which Exam Should You Take for Your MBA Dream?", excerpt: "A comprehensive comparison of GMAT Focus Edition vs CAT 2025 — scoring, difficulty, B-school preferences, and why dual preparation maximizes your chances.", href: "/blogs/gmat-vs-cat" },
-  { tag: "Strategy", emoji: "📊", title: "75% Syllabus Overlap: How to Prepare for GMAT and CAT Simultaneously", excerpt: "Discover the exact topic intersections between GMAT Quant and CAT QA, GMAT Verbal and CAT VARC — and how to build one unified study plan.", href: "/blogs/gmat-cat-dual-prep-strategy" },
-  { tag: "B-Schools", emoji: "🏫", title: "ISB vs IIM: Which MBA Program Suits Your Goals?", excerpt: "A detailed comparison of ISB Hyderabad, IIM Ahmedabad, IIM Bangalore, and IIM Calcutta — culture, placement, fees, and the ideal candidate profile.", href: "/blogs/isb-vs-iim-comparison" }
+  { tag: "Strategy", emoji: "📊", title: "75% Syllabus Overlap: How to Prepare for GMAT and CAT Simultaneously", excerpt: "Discover the exact topic intersections between GMAT Quant and CAT QA, GMAT Verbal and CAT VARC — and how to build one unified study plan.", href: "/blogs/gmat-vs-cat-which-is-better-for-mba-in-2026" },
+  { tag: "B-Schools", emoji: "🏫", title: "ISB vs IIM: Which MBA Program Suits Your Goals?", excerpt: "A detailed comparison of ISB Hyderabad, IIM Ahmedabad, IIM Bangalore, and IIM Calcutta — culture, placement, fees, and the ideal candidate profile.", href: "/blogs/gmat-for-isb" }
 ];
 
 export default function GmatCatChennaiContent() {

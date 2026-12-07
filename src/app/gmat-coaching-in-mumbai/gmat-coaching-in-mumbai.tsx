@@ -29,7 +29,7 @@ const data = gmatCitiesData.mumbai;
 const articles = [
   { tag: "GMAT Strategy", emoji: "🎯", title: "GMAT Focus Edition vs Classic GMAT: What Changed and What Matters", excerpt: "A comprehensive breakdown of every structural, content, and scoring difference between the old GMAT and the new GMAT Focus Edition launched in 2023.", href: "/blogs/gmat-focus-edition-vs-classic" },
   { tag: "Quant Tips", emoji: "🔢", title: "How to Score 85th+ Percentile in GMAT Quantitative Reasoning", excerpt: "Proven strategies for Data Sufficiency, Problem Solving, and the new Data Insights section — all tested with 700+ scorers at MBA Wizards.", href: "/blogs/gmat-quant-85-percentile" },
-  { tag: "Study Plan", emoji: "📅", title: "The 90-Day GMAT Focus Edition Study Plan for Working Professionals", excerpt: "A day-by-day structured plan balancing office hours with rigorous GMAT preparation, designed for students with 2–3 hours daily availability.", href: "/blogs/gmat-90-day-study-plan" }
+  { tag: "Study Plan", emoji: "📅", title: "The 90-Day GMAT Focus Edition Study Plan for Working Professionals", excerpt: "A day-by-day structured plan balancing office hours with rigorous GMAT preparation, designed for students with 2–3 hours daily availability.", href: "/blogs/gmat-study-plan-90-days" }
 ];
 
 export default function GmatMumbaiContent() {

@@ -24,8 +24,7 @@ const data = catCitiesData.mumbai;
 
 const articles = [
   { tag: "CAT Strategy", emoji: "🧩", title: "CAT 2025 DILR: How to Crack the Toughest Section with Novel Set Strategies", excerpt: "Deep-dive into the 5 most common CAT DILR set types, with frameworks for solving unconventional puzzles under 2-minute time pressure.", href: "/blogs/cat-2025-dilr-strategy" },
-  { tag: "VARC Tips", emoji: "📖", title: "CAT VARC 99 Percentile: Speed Reading Techniques for IIM Aspirants", excerpt: "Proven reading comprehension strategies that allow you to process a 600-word passage in under 60 seconds without losing accuracy.", href: "/blogs/cat-varc-99-percentile" },
-  { tag: "IIM Prep", emoji: "🎓", title: "IIM WAT-PI Preparation: The Complete Guide from Shortlist to Final Admit", excerpt: "Everything from writing a compelling Written Ability Test response to cracking the IIM Ahmedabad panel interview with confidence.", href: "/blogs/iim-wat-pi-preparation" }
+  { tag: "IIM Prep", emoji: "🎓", title: "IIM WAT-PI Preparation: The Complete Guide from Shortlist to Final Admit", excerpt: "Everything from writing a compelling Written Ability Test response to cracking the IIM Ahmedabad panel interview with confidence.", href: "/blogs/iim-wat-gd-pi-preparation" }
 ];
 
 export default function CatMumbaiContent() {

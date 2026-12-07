@@ -23,9 +23,9 @@ const data = gmatGreCitiesData.mumbai;
 
 
 const articles = [
-  { tag: "Comparison", emoji: "🎯", title: "GMAT vs GRE for MBA: Which Test Do Top Business Schools Prefer?", excerpt: "A data-driven analysis of GMAT vs GRE preferences at Harvard, Wharton, Booth, INSEAD, and LBS — with acceptance rate comparisons.", href: "/blogs/gmat-vs-gre-for-mba" },
-  { tag: "Dual Strategy", emoji: "📊", title: "How to Prepare for GMAT and GRE Simultaneously: The Complete Dual Prep Guide", excerpt: "Proven dual preparation strategies that leverage overlapping content between GMAT Focus Edition and GRE General Test.", href: "/blogs/gmat-gre-dual-prep" },
-  { tag: "Resources", emoji: "🌍", title: "Top Global MBA Programs That Accept Both GMAT and GRE in 2025", excerpt: "A curated list of 100+ programs at Harvard, MIT Sloan, Wharton, INSEAD, and London Business School with score cutoffs.", href: "/blogs/mba-programs-gmat-gre-2025" }
+  { tag: "Comparison", emoji: "🎯", title: "GMAT vs GRE for MBA: Which Test Do Top Business Schools Prefer?", excerpt: "A data-driven analysis of GMAT vs GRE preferences at Harvard, Wharton, Booth, INSEAD, and LBS — with acceptance rate comparisons.", href: "/blogs/gmat-vs-gre-which-test-for-mba" },
+  { tag: "Dual Strategy", emoji: "📊", title: "How to Prepare for GMAT and GRE Simultaneously: The Complete Dual Prep Guide", excerpt: "Proven dual preparation strategies that leverage overlapping content between GMAT Focus Edition and GRE General Test.", href: "/blogs/gmatgre-dual-preparation-maximize-mba-application-options" },
+  { tag: "Resources", emoji: "🌍", title: "Top Global MBA Programs That Accept Both GMAT and GRE in 2025", excerpt: "A curated list of 100+ programs at Harvard, MIT Sloan, Wharton, INSEAD, and London Business School with score cutoffs.", href: "/blogs/good-gmat-gre-score-for-top-mba" }
 ];
 
 export default function GmatGreMumbaiContent() {
