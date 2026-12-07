@@ -19,13 +19,20 @@ export default function AnimatedCounter({
   decimals = 0,
   className = "",
 }: AnimatedCounterProps) {
-  const [count, setCount] = useState(0);
+  const [count, setCount] = useState(end);
   const elementRef = useRef<HTMLSpanElement>(null);
   const hasAnimated = useRef(false);
 
   useEffect(() => {
     const node = elementRef.current;
     if (!node) return;
+
+    if (
+      typeof window !== "undefined" &&
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    ) {
+      return;
+    }
 
     const observer = new IntersectionObserver(
       (entries) => {
@@ -63,7 +70,7 @@ export default function AnimatedCounter({
   const formatted = decimals > 0 ? count.toFixed(decimals) : Math.floor(count).toLocaleString();
 
   return (
-    <span ref={elementRef} className={className}>
+    <span ref={elementRef} className={className} style={{ fontVariantNumeric: "tabular-nums" }}>
       {prefix}
       {formatted}
       {suffix}
