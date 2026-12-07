@@ -1,3 +1,4 @@
+import Image from "next/image";
 import styles from "./TestimonialCard.module.css";
 
 export interface TestimonialProps {
@@ -28,11 +29,12 @@ export default function TestimonialCard({
       <p className={styles.quoteText}>&ldquo;{review}&rdquo;</p>
 
       <div className={styles.authorRow}>
-        <img
+        <Image
           src={image}
           alt={name}
+          width={56}
+          height={56}
           className={styles.authorImg}
-          loading="lazy"
         />
         <div className={styles.authorMeta}>
           <span className={styles.authorName}>{name}</span>

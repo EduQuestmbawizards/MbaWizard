@@ -1,3 +1,4 @@
+import Image from "next/image";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import styles from "./ToppersHero.module.css";
 
@@ -5,9 +6,13 @@ export default function ToppersHero() {
   return (
     <section className={styles.hero}>
       <div className={styles.heroBackground}>
-        <img
+        <Image
           src="/images/heroes/hero-toppers.jpg"
           alt="Top MBA Graduating Achievers"
+          width={1920}
+          height={1080}
+          sizes="100vw"
+          priority
           className={styles.heroImage}
         />
         <div className={styles.heroOverlay} />

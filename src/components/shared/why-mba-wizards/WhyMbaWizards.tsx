@@ -1,3 +1,4 @@
+import Image from "next/image";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import styles from "./WhyMbaWizards.module.css";
 
@@ -67,9 +68,11 @@ export default function WhyMbaWizards({ exam }: WhyMbaWizardsProps) {
         </div>
 
         <div className={styles.founderBox}>
-          <img
+          <Image
             src="/images/common/mbawizards-logo-darkbg.svg"
             alt="MBA Wizards Leadership"
+            width={80}
+            height={80}
             className={styles.founderImg}
           />
           <div>

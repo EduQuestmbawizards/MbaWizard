@@ -1,6 +1,8 @@
 "use client";
 
+import { useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { BlogSummary, Blog } from "@/lib/blog";
 import styles from "./BlogCard.module.css";
 
@@ -42,19 +44,20 @@ function WPBadge() {
 export default function BlogCard({ blog, index: _index = 0, priority = false }: BlogCardProps) {
   const href = `/blogs/${blog.slug}`;
   const initialSrc = blog.coverImage || "/images/blogs/scenery/analytics-study-desk.jpg";
+  const [imgSrc, setImgSrc] = useState(initialSrc);
 
   return (
     <Link href={href} className={styles.card}>
       <div className={styles.overlayImage}>
-        <img
-          src={initialSrc}
+        <Image
+          src={imgSrc}
           alt={blog.title}
+          width={800}
+          height={500}
+          sizes="(max-width: 768px) 100vw, (max-width: 1024px) 50vw, 33vw"
+          priority={priority}
           className={styles.bgImage}
-          loading={priority ? undefined : "lazy"}
-          onError={(e) => {
-            e.currentTarget.onerror = null;
-            e.currentTarget.src = "/images/blogs/scenery/analytics-study-desk.jpg";
-          }}
+          onError={() => setImgSrc("/images/blogs/scenery/analytics-study-desk.jpg")}
         />
       </div>
       <div className={styles.overlayGradient} />

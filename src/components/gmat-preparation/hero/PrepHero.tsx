@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import { siteConfig } from "@/data/site-config";
@@ -9,9 +11,13 @@ export default function PrepHero() {
   return (
     <section className={styles.hero}>
       <div className={styles.heroBackground}>
-        <img
+        <Image
           src="/images/heroes/hero-gmat.jpg"
           alt="GMAT Comprehensive Preparation"
+          width={1920}
+          height={1080}
+          sizes="100vw"
+          priority
           className={styles.heroImage}
         />
         <div className={styles.heroOverlay} />

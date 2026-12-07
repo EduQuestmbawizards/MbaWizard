@@ -1,6 +1,7 @@
 "use client";
 
 import { useRef, useState, useEffect } from "react";
+import Image from "next/image";
 import styles from "./TestimonialsCarousel.module.css";
 
 export interface Testimonial {
@@ -111,11 +112,12 @@ export default function TestimonialsCarousel({
                 <div className={styles.stars}>⭐⭐⭐⭐⭐</div>
                 <p className={styles.quote}>&ldquo;{t.quote}&rdquo;</p>
                 <div className={styles.person}>
-                  <img
+                  <Image
                     src={t.image || "/images/toppers/karan-780.jpeg"}
                     alt={t.name}
+                    width={56}
+                    height={56}
                     className={styles.avatarImg}
-                    loading="lazy"
                   />
                   <div className={styles.personInfo}>
                     <div className={styles.personName}>{t.name}</div>

@@ -1,5 +1,7 @@
 "use client";
 
+import Image from "next/image";
+
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import { siteConfig } from "@/data/site-config";
@@ -17,9 +19,13 @@ export default function CatCityHero({ preTitle, title, titleHighlight, subtitle,
   return (
     <section className={styles.hero}>
       <div className={styles.heroBackground}>
-        <img
+        <Image
           src="/images/heroes/hero-cat.jpg"
           alt={`CAT Coaching in ${city} - MBA Wizards`}
+          width={1920}
+          height={1080}
+          sizes="100vw"
+          priority
           className={styles.heroImage}
         />
         <div className={styles.heroOverlay} />

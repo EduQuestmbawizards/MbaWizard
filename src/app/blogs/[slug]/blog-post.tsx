@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import type { BlogPost } from "@/data/blogs-data";
 import styles from "./blog-post.module.css";
 
@@ -30,9 +31,11 @@ export default function BlogPostContent({ post }: BlogPostContentProps) {
           <h1 className={styles.title}>{post.title}</h1>
 
           <div className={styles.authorBox}>
-            <img
+            <Image
               src="/images/common/mbawizards-logo.svg"
               alt="MBA Wizards Faculty"
+              width={48}
+              height={48}
               className={styles.authorAvatar}
             />
             <div>

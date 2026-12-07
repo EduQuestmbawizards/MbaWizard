@@ -2,6 +2,7 @@
 
 import { useEffect, useRef, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { Blog, BlogSummary } from "@/lib/blog";
 import BlogCard from "./BlogCard";
 import LeadMagnetBanner from "./LeadMagnetBanner";
@@ -236,14 +237,14 @@ export default function BlogDetail({ blog, relatedBlogs = [] }: BlogDetailProps)
       {blog.coverImage && (
         <div className={styles.containerFluid}>
           <div className={styles.coverWrapper}>
-            <img
+            <Image
               src={blog.coverImage}
               alt={blog.coverImageAlt || blog.title}
+              width={1200}
+              height={630}
+              sizes="(max-width: 1024px) 100vw, 1200px"
+              priority
               className={styles.coverImage}
-              onError={(e) => {
-                e.currentTarget.onerror = null;
-                e.currentTarget.src = "/images/blogs/scenery/analytics-study-desk.jpg";
-              }}
             />
           </div>
         </div>
@@ -365,15 +366,13 @@ export default function BlogDetail({ blog, relatedBlogs = [] }: BlogDetailProps)
                   if (block.type === "image") {
                     return (
                       <figure key={idx} className={styles.imageWrapper}>
-                        <img
+                        <Image
                           src={block.src}
                           alt={block.alt || blog.title}
+                          width={1200}
+                          height={675}
+                          sizes="(max-width: 1024px) 100vw, 800px"
                           className={styles.contentImage}
-                          loading="lazy"
-                          onError={(e) => {
-                            e.currentTarget.onerror = null;
-                            e.currentTarget.src = "/images/heroes/hero-gmat.jpg";
-                          }}
                         />
                         {block.caption && (
                           <figcaption className={styles.imageCaption}>
@@ -753,9 +752,11 @@ export default function BlogDetail({ blog, relatedBlogs = [] }: BlogDetailProps)
               <h4 className={styles.quickLinksTitle}>About The Author</h4>
               <div className={styles.authorBox}>
                 <div className={styles.authorImgWrapper}>
-                  <img
+                  <Image
                     src="/images/common/mbawizards-logo.svg"
                     alt="MBA Wizards Mentorship Team"
+                    width={64}
+                    height={64}
                     className={styles.founderThumbnail}
                   />
                 </div>
