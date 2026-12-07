@@ -2806,7 +2806,7 @@ export const problemAwarePrepBlogs: MasterBlogPost[] = [
       },
       {
         type: "heading",
-        text: "30. Guarantee Your Interview Readiness with MBA Wizards Mentorship",
+        text: "30. Build Your Interview Readiness with MBA Wizards Mentorship",
         level: 2
       },
       {
@@ -3640,7 +3640,7 @@ export const problemAwarePrepBlogs: MasterBlogPost[] = [
     slug: "how-to-identify-hidden-weaknesses-before-test-day",
     title: "How To Identify Hidden Weaknesses Before Test Day: The 360-Degree Diagnostic Forensic Audit",
     subtitle: "A comprehensive pre-exam auditing methodology to uncover dormant score leakages, pacing vulnerabilities, and psychometric blind spots before they cost you on official test day.",
-    excerpt: "Heading into test day with undetected score leakages? Run our 360-Degree Diagnostic Forensic Audit to eliminate hidden weaknesses and guarantee your target score.",
+    excerpt: "Heading into test day with undetected score leakages? Run our 360-Degree Diagnostic Forensic Audit to eliminate hidden weaknesses and work toward your target score.",
     metaTitle: "Find Hidden Weaknesses Before GMAT Test Day | MBA Wizards",
     metaDescription: "Find hidden weaknesses before GMAT test day with a diagnostic audit of accuracy, pacing and fatigue so you can fix leaks in time.",
     coverImage: "/images/blogs/scenery/blog-15-adaptive-testing.jpg",
@@ -4016,7 +4016,7 @@ export const problemAwarePrepBlogs: MasterBlogPost[] = [
       },
       {
         type: "heading",
-        text: "30. Guarantee Your 705+ Test Day Success with MBA Wizards Mentorship",
+        text: "30. Prepare for 705+ Test Day Success with MBA Wizards Mentorship",
         level: 2
       },
       {

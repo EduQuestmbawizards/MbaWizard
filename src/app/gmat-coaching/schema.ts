@@ -71,7 +71,7 @@ export const gmatJsonLd = {
           name: "How much does GMAT coaching cost?",
           acceptedAnswer: {
             "@type": "Answer",
-            text: "GMAT coaching at MBA Wizards ranges from ₹35,000 for comprehensive live online programs to ₹75,000 for intensive 1-on-1 mentorship and 700+ guarantee programs, inclusive of all materials and full-length adaptive mocks.",
+            text: "GMAT coaching at MBA Wizards ranges from ₹35,000 for comprehensive live online programs to ₹75,000 for intensive 1-on-1 mentorship and intensive programs aimed at 700+ scores, inclusive of all materials and full-length adaptive mocks.",
           },
         },
         {
