@@ -21,7 +21,7 @@ const rows = [
   },
   {
     section: "Total Duration",
-    questions: "55 questions + 1 essay",
+    questions: "54 questions + 1 essay",
     time: "~1 hr 58 min",
     desc: "Shorter, streamlined format (revised ETS GRE format)",
   },

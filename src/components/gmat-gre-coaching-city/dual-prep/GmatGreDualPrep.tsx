@@ -113,8 +113,8 @@ export default function GmatGreDualPrep({ city }: GmatGreDualPrepProps) {
             </div>
             <div className={styles.compCol}>
               <h4 className={styles.compColTitle}>Writing & Analytics</h4>
-              <p className={styles.compItem}>GMAT argument analysis training</p>
-              <p className={styles.compItem}>GRE Issue and Argument essay mastery</p>
+              <p className={styles.compItem}>GMAT Data Insights &amp; Critical Reasoning</p>
+              <p className={styles.compItem}>GRE Analytical Writing (Analyze an Issue) mastery</p>
               <p className={styles.compItem}>Alternating GMAT + GRE full-length mocks</p>
               <p className={styles.compItem}>Comparative score analysis reports</p>
               <p className={styles.compItem}>Strategic test selection counseling</p>

@@ -36,7 +36,7 @@ export default function GreCityCurriculum({ city }: GreCityCurriculumProps) {
               <tr>
                 <td className={styles.sectionBadge}>Verbal Reasoning</td>
                 <td>27 Questions (2 sections)</td>
-                <td>47 min total</td>
+                <td>41 min total</td>
                 <td>Reading Comprehension, Text Completion, Sentence Equivalence</td>
                 <td>130–170</td>
               </tr>
@@ -49,17 +49,10 @@ export default function GreCityCurriculum({ city }: GreCityCurriculumProps) {
               </tr>
               <tr>
                 <td className={styles.sectionBadge}>Analytical Writing</td>
-                <td>2 Essays</td>
-                <td>60 min total</td>
-                <td>Analyze an Issue Essay + Analyze an Argument Essay</td>
+                <td>1 Essay</td>
+                <td>30 min</td>
+                <td>Analyze an Issue Task</td>
                 <td>0–6</td>
-              </tr>
-              <tr>
-                <td className={styles.sectionBadge}>Unscored / Research</td>
-                <td>Variable</td>
-                <td>Variable</td>
-                <td>Experimental section not counted in final score</td>
-                <td>N/A</td>
               </tr>
             </tbody>
           </table>
@@ -96,12 +89,12 @@ export default function GreCityCurriculum({ city }: GreCityCurriculumProps) {
             <div className={styles.currIcon}>✍️</div>
             <h3 className={styles.currTitle}>Analytical Writing Assessment</h3>
             <ul className={styles.currList}>
-              <li className={styles.currItem}>Issue Essay: argument development techniques</li>
+              <li className={styles.currItem}>Issue Essay: thesis &amp; argument development techniques</li>
               <li className={styles.currItem}>Evidence evaluation and logical structure</li>
               <li className={styles.currItem}>Academic aptitude for scholarly writing</li>
-              <li className={styles.currItem}>Argument Essay: logical fallacy identification</li>
-              <li className={styles.currItem}>Counter-argument development skills</li>
-              <li className={styles.currItem}>Time-bound essay drafting under pressure</li>
+              <li className={styles.currItem}>Addressing counter-arguments and nuanced perspectives</li>
+              <li className={styles.currItem}>Clear examples and structured paragraphing</li>
+              <li className={styles.currItem}>Time-bound 30-minute essay drafting under pressure</li>
             </ul>
           </div>
         </div>

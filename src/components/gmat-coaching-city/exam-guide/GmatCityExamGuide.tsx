@@ -11,12 +11,12 @@ export default function GmatCityExamGuide({ city }: GmatCityExamGuideProps) {
         <div className={styles.header}>
           <span className={styles.preTitle}>Exam Architecture</span>
           <h2 className={styles.title}>
-            GMAT 2025 Focus Edition Guide for <span className={styles.titleHighlight}>{city}</span> Aspirants
+            GMAT Focus Edition Guide for <span className={styles.titleHighlight}>{city}</span> Aspirants
           </h2>
           <p className={styles.subtitle}>
             The Graduate Management Admission Test (GMAT) is a computer-adaptive test conducted by the
-            Graduate Management Admission Council (GMAC) worldwide. It assesses analytical writing,
-            quantitative reasoning, verbal reasoning, and data analysis in standard business English.
+            Graduate Management Admission Council (GMAC) worldwide. It assesses quantitative reasoning,
+            verbal reasoning, and data insights in standard business English.
           </p>
         </div>
 
