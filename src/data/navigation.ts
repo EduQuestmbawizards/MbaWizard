@@ -115,6 +115,9 @@ export const navigationItems: NavItem[] = [
       { title: "Is an MBA Right for You?", href: "/blogs/mba-awareness-career-growth" },
       { title: "Why MBA in Hong Kong? (2027)", href: "/blogs/why-consider-an-mba-in-hong-kong" },
       { title: "HK International Business Hub", href: "/blogs/what-makes-hong-kong-an-international-business-hub" },
+      { title: "CityUHK Campus & Kowloon Tong", href: "/blogs/cityuhk-campus-kowloon-tong-location" },
+      { title: "5 Questions Before Choosing an MBA", href: "/blogs/five-questions-before-choosing-an-mba" },
+      { title: "What Does an MBA Help You Learn?", href: "/blogs/what-does-an-mba-help-you-learn" },
     ],
   },
   {
