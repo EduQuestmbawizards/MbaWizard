@@ -64,7 +64,7 @@ export default function GmatCatCityPedagogy({ city }: GmatCatCityPedagogyProps) 
             <div className={styles.stepNumber}>05</div>
             <div className={styles.stepContent}>
               <h3 className={styles.stepTitle}>Full-Length Dual Mock Testing &amp; Score Projection</h3>
-              <p className={styles.stepDesc}>Students alternate between GMAT adaptive simulation (4 difficulty tiers) and full-length CAT mocks. Experiencing all levels of toughness in both formats builds immense psychological resilience, transforming high-pressure exam environments into familiar territory. Weaknesses become strengths — guaranteed.</p>
+              <p className={styles.stepDesc}>Students alternate between GMAT adaptive simulation (4 difficulty tiers) and full-length CAT mocks. Experiencing all levels of toughness in both formats builds immense psychological resilience, transforming high-pressure exam environments into familiar territory. Turn weaknesses into strengths with targeted practice.</p>
             </div>
           </div>
         </div>

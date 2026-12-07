@@ -77,7 +77,7 @@ export default function GmatCityPedagogy({ city }: GmatCityPedagogyProps) {
                 <div className={styles.phaseBox}>
                   <h4 className={styles.phaseTitle}>Phase B: Accuracy Conditioning</h4>
                   <p className={styles.phaseText}>
-                    Double the volume of practice questions to guarantee near-100% precision. Eliminate avoidable careless errors completely.
+                    Double the volume of practice questions to build precision. Eliminate avoidable careless errors completely.
                   </p>
                 </div>
                 <div className={styles.phaseBox}>
