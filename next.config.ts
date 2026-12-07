@@ -50,6 +50,16 @@ const nextConfig: NextConfig = {
         permanent: true,
       },
       {
+        source: "/blog",
+        destination: "/blogs",
+        permanent: true,
+      },
+      {
+        source: "/blog/:slug",
+        destination: "/blogs/:slug",
+        permanent: true,
+      },
+      {
         source: "/thank-you",
         destination: "/contact-us",
         permanent: true,
