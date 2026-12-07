@@ -62,6 +62,11 @@ export const gmat735Blog: MasterBlogPost = {
       text: "There is a particular kind of tired that has nothing to do with sleep. It is the tiredness of working hard for months and watching the needle refuse to move. That was me before MbaWizards.",
     },
     {
+      type: "quote",
+      text: "Editorial note: This is an illustrative student journey. Individual results vary and are not guaranteed.",
+      author: "MBA Wizards Admissions Editorial Board",
+    },
+    {
       type: "paragraph",
       text: "I was a seasoned professional with a clear dream: an MBA that would take my career to the next level. I had the work experience, the ambition and the discipline. What I did not have was a GMAT score that matched my effort. And the longer that gap lasted, the heavier everything felt.",
     },

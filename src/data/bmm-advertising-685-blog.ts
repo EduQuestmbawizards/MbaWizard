@@ -62,6 +62,11 @@ export const bmmAdvertising685Blog: MasterBlogPost = {
       text: "If you had asked me a few years ago what a GMAT preparation plan would look like in my life, I would have laughed. I was the person who loved brands, stories and big ideas, and who quietly avoided anything involving mathematical formulas.",
     },
     {
+      type: "quote",
+      text: "Editorial note: This is an illustrative student journey. Individual results vary and are not guaranteed.",
+      author: "MBA Wizards Admissions Editorial Board",
+    },
+    {
       type: "paragraph",
       text: "I had a **Bachelor in Mass Media (BMM)**, a fast-paced career in advertising, and an identity built entirely around creativity. I also had a dream that felt completely out of reach: an MBA that would let me move from advertising agencies into the world of technology.",
     },

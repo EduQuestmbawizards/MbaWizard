@@ -58,6 +58,11 @@ export const ipUniversity675Blog: MasterBlogPost = {
       text: "Some of the biggest decisions in life begin with the smallest moments. Mine began with a casual conversation over coffee with friends, the kind where you complain about assignments, laugh about exams and quietly wonder what comes after graduation.",
     },
     {
+      type: "quote",
+      text: "Editorial note: This is an illustrative student journey. Individual results vary and are not guaranteed.",
+      author: "MBA Wizards Admissions Editorial Board",
+    },
+    {
       type: "paragraph",
       text: "In the middle of that conversation, someone mentioned **MbaWizards**. I did not think much of it then, but the name stayed in my head. A few months later, I had a **675 on the GMAT Focus Edition** (96th percentile), a clear plan for my MBA journey and a confidence I never knew I could have.",
     },

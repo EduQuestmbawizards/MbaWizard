@@ -58,6 +58,11 @@ export const gymTrainer685Blog: MasterBlogPost = {
       text: "If you had told me a few years ago that I would one day be celebrating a GMAT score, I would have laughed and gone back to setting up the dumbbell rack.",
     },
     {
+      type: "quote",
+      text: "Editorial note: This is an illustrative student journey. Individual results vary and are not guaranteed.",
+      author: "MBA Wizards Admissions Editorial Board",
+    },
+    {
       type: "paragraph",
       text: "For years, my life revolved around the gym. I woke up early, trained clients, corrected their form, pushed them through the last difficult rep and cheered when they hit their goals. I loved the energy of that world. But somewhere along the way, a quiet question started following me around: *Is this really where I want to be five or ten years from now?*",
     },

@@ -61,6 +61,11 @@ export const gmat440To685Blog: MasterBlogPost = {
       text: "Some stories begin with natural talent. Mine began with a **440**.",
     },
     {
+      type: "quote",
+      text: "Editorial note: This is an illustrative student journey. Individual results vary and are not guaranteed.",
+      author: "MBA Wizards Admissions Editorial Board",
+    },
+    {
       type: "paragraph",
       text: "That was the score on my first official GMAT mock test, taken late one night in September 2023, right after I smoked what I promised myself would be my last cigarette. I was working as a consultant at a leading Japanese firm in [Gurgaon](/gmat-coaching-in-gurgaon), I had ambition in abundance, and I had just been told by a computer algorithm that I was miles away from where I wanted to be.",
     },
