@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
+import FreeMockButton from "@/components/shared/free-mock-button/FreeMockButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./CatCityHero.module.css";
 
@@ -38,6 +39,7 @@ export default function CatCityHero({ preTitle, title, titleHighlight, subtitle,
             Book Free Demo in {city}
           </Link>
           <a href={`${siteConfig.whatsappUrl}%2C%20i%27m%20inquiring%20about%20CAT%20coaching%20in%20${city}.`} target="_blank" rel="noopener noreferrer" className={styles.secondaryBtn}>💬 Chat with {city} Mentor</a>
+          <FreeMockButton href="https://cat-mock.mbawizards.co.in/" />
         </div>
         <div className={styles.statsGrid}>
           <div className={styles.statCard}><div className={styles.statValue}><AnimatedCounter end={98} suffix="%" /></div><div className={styles.statLabel}>Success Ratio</div></div>

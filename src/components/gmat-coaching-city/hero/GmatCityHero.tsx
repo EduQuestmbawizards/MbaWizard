@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
+import FreeMockButton from "@/components/shared/free-mock-button/FreeMockButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./GmatCityHero.module.css";
 
@@ -54,6 +55,7 @@ export default function GmatCityHero({
           >
             💬 Chat with {city} Mentor
           </a>
+          <FreeMockButton href="https://gmat-mock.mbawizards.co.in/#mock-tests" />
         </div>
 
         <div className={styles.statsGrid}>

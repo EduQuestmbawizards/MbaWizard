@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
+import FreeMockButton from "@/components/shared/free-mock-button/FreeMockButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./PrepHero.module.css";
 
@@ -42,6 +43,7 @@ export default function PrepHero() {
           >
             💬 Consult an Expert
           </a>
+          <FreeMockButton href="https://gmat-mock.mbawizards.co.in/#mock-tests" />
         </div>
 
         <div className={styles.statsGrid}>

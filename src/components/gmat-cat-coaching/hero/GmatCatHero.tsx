@@ -1,5 +1,6 @@
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
 import OpenDemoButton from "@/components/shared/open-demo-button/OpenDemoButton";
+import FreeMockButton from "@/components/shared/free-mock-button/FreeMockButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./GmatCatHero.module.css";
 
@@ -27,6 +28,8 @@ export default function GmatCatHero() {
           >
             💬 Talk to an Expert
           </a>
+          <FreeMockButton href="https://gmat-mock.mbawizards.co.in/#mock-tests" label="Free Mock Test (GMAT)" />
+          <FreeMockButton href="https://cat-mock.mbawizards.co.in/" label="Free Mock Test (CAT)" />
         </div>
 
         <div className={styles.statsGrid}>

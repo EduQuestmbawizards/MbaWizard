@@ -2,6 +2,7 @@ import Image from "next/image";
 
 import Link from "next/link";
 import AnimatedCounter from "@/components/shared/animated-counter/AnimatedCounter";
+import FreeMockButton from "@/components/shared/free-mock-button/FreeMockButton";
 import { siteConfig } from "@/data/site-config";
 import styles from "./CatHero.module.css";
 
@@ -42,6 +43,7 @@ export default function CatHero() {
           >
             💬 Talk to an Expert
           </a>
+          <FreeMockButton href="https://cat-mock.mbawizards.co.in/" />
         </div>
 
         <div className={styles.heroStatsRow}>
