@@ -109,7 +109,6 @@ export const navigationItems: NavItem[] = [
     href: "/premium-university-consulting-packages",
     subItems: [
       { title: "Global Admissions Consulting", href: "/premium-university-consulting-packages" },
-      { title: "CityUHK MBA Hub (Explore)", href: "/cityuhk-mba" },
       { title: "CityUHK MBA Programme Guide", href: "/blogs/cityuhk-mba-programme-understanding" },
       { title: "CityUHK MBA Intro (2027)", href: "/blogs/cityuhk-mba-introduction-prospective-applicants" },
       { title: "Is an MBA Right for You?", href: "/blogs/mba-awareness-career-growth" },
@@ -148,7 +147,6 @@ export const navigationItems: NavItem[] = [
 ];
 
 export const footerPopularCourses = [
-  { title: "CityUHK MBA Hub (New)", href: "/cityuhk-mba" },
   { title: "AI Study Planner", href: "/ai-study-planner" },
   { title: "AI Career Intelligence", href: "/career-intelligence" },
   { title: "GMAT Coaching", href: "/gmat-coaching" },
@@ -158,7 +156,6 @@ export const footerPopularCourses = [
 ];
 
 export const footerUsefulLinks = [
-  { title: "CityUHK MBA Hub (Explore)", href: "/cityuhk-mba" },
   { title: "AI Study Planner Portal", href: "/ai-study-planner" },
   { title: "Career Intelligence Tool", href: "/career-intelligence" },
   { title: "About Us", href: "/about-us" },

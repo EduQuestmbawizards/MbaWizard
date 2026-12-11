@@ -224,7 +224,6 @@ export const cityuhkProgrammeUnderstandingBlog: MasterBlogPost = {
         "[Why Consider an MBA in Hong Kong? The Complete Destination Guide for 2027 Applicants](/blogs/why-consider-an-mba-in-hong-kong)",
         "[CityUHK MBA: An Introduction for Prospective Applicants](/blogs/cityuhk-mba-introduction-prospective-applicants)",
         "[What Makes Hong Kong an International Business Hub?](/blogs/what-makes-hong-kong-an-international-business-hub)",
-        "[CityUHK MBA Hub Page](/cityuhk-mba)",
       ],
     },
     {

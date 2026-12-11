@@ -197,7 +197,6 @@ export const mbaAwarenessCareerGrowthBlog: MasterBlogPost = {
         "[CityUHK MBA: An Introduction for Prospective Applicants](/blogs/cityuhk-mba-introduction-prospective-applicants)",
         "[What Makes Hong Kong an International Business Hub?](/blogs/what-makes-hong-kong-an-international-business-hub)",
         "[CityUHK MBA Programme Understanding: Structure, Format & Curriculum](/blogs/cityuhk-mba-programme-understanding)",
-        "[CityUHK MBA Hub Page](/cityuhk-mba)",
       ],
     },
     {

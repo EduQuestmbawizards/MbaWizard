@@ -10,7 +10,6 @@ const knownAppRoutes = new Set([
   "blogs",
   "career-intelligence",
   "cat",
-  "cityuhk-mba",
   "contact-us",
   "corporate-training",
   "education-loan",
