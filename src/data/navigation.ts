@@ -26,8 +26,12 @@ export const navigationItems: NavItem[] = [
     href: "/about-us",
   },
   {
-    title: "AI Study Planner",
-    href: "/ai-study-planner",
+    title: "AI Tools",
+    subItems: [
+      { title: "UniTracker (AI App Tracker)", href: "/unitracker" },
+      { title: "AI Study Planner", href: "/ai-study-planner" },
+      { title: "Career Intelligence", href: "/career-intelligence" },
+    ],
   },
   {
     title: "Test Prep",
@@ -147,6 +151,7 @@ export const navigationItems: NavItem[] = [
 ];
 
 export const footerPopularCourses = [
+  { title: "UniTracker (AI App Tracker)", href: "/unitracker" },
   { title: "AI Study Planner", href: "/ai-study-planner" },
   { title: "AI Career Intelligence", href: "/career-intelligence" },
   { title: "GMAT Coaching", href: "/gmat-coaching" },
@@ -156,6 +161,7 @@ export const footerPopularCourses = [
 ];
 
 export const footerUsefulLinks = [
+  { title: "UniTracker Portal", href: "/unitracker" },
   { title: "AI Study Planner Portal", href: "/ai-study-planner" },
   { title: "Career Intelligence Tool", href: "/career-intelligence" },
   { title: "About Us", href: "/about-us" },
